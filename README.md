@@ -1,9 +1,10 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Agustina%20Cordoba&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desarrolladora%20Backend%20Junior&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
 
 <a href="https://github.com/agustinacordoba-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=B24BF3&center=true&vCenter=true&width=650&lines=%C2%A1Hola%2C+soy+Agustina!+%F0%9F%91%8B;Estudiante+de+Desarrollo+Web+%E2%80%93+UNLaM;Backend+con+Java+%26+Spring+%E2%98%95;POO+%C2%B7+SOLID+%C2%B7+TDD;Busco+mi+primera+oportunidad+como+Jr+%2F+Pasante+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=B24BF3&center=true&vCenter=true&width=650&lines=%C2%A1Hola%2C+soy+Agustina!+%F0%9F%91%8B;Estudiante+de+Desarrollo+Web+%E2%80%93+UNLaM;Backend+con+Java+%26+Spring+%E2%98%95;POO+%C2%B7+SOLID+%C2%B7+TDD" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -63,26 +64,26 @@ Aplicación web usada en **Programando un Mundo Mejor**, el evento anual de la O
 
 ---
 
-## 📊 Mis estadísticas
+## Mis estadísticas
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="lenguajes"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agustinacordoba-dev&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="lenguajes"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=radical&hide_border=true&background=0d1117" alt="streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=agustinacordoba-dev&theme=radical&hide_border=true&background=0d1117" alt="streak"/>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TU_USUARIO&theme=react-dark&hide_border=true&bg_color=0d1117&color=b24bf3&line=b24bf3&point=ffffff" alt="actividad" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=agustinacordoba-dev&theme=react-dark&hide_border=true&bg_color=0d1117&color=b24bf3&line=b24bf3&point=ffffff" alt="actividad" width="95%"/>
 
 </div>
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 <div align="center">
 
