@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Agustina%20Cordoba&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desarrolladora%20Backend%20Junior&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
@@ -68,7 +67,7 @@ Aplicación web usada en **Programando un Mundo Mejor**, el evento anual de la O
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=agustinacordoba-dev&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" alt="stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agustinacordoba-dev&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="lenguajes"/>
 
 <br/>
