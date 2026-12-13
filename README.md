@@ -76,8 +76,6 @@ Aplicación web usada en **Programando un Mundo Mejor**, el evento anual de la O
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=agustinacordoba-dev&theme=react-dark&hide_border=true&bg_color=0d1117&color=b24bf3&line=b24bf3&point=ffffff" alt="actividad" width="95%"/>
-
 </div>
 
 ---
