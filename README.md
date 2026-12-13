@@ -57,7 +57,7 @@ Aplicación web usada en **Programando un Mundo Mejor**, el evento anual de la O
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
 
-[Ver repositorio](https://github.com/ValentinaBS/PasaporteDigital) · [Ver aplicación](https://script.google.com/macros/s/AKfycbxWU2H5ruXtGQlwnqVBbI6fLZOLNTFOIfY387eHUBLUG5ZR13edQ5vrMDrM5tI3Gq8N/exec)
+[Ver repositorio](https://github.com/agustinacordoba-dev/PasaporteDigital) · [Ver aplicación](https://script.google.com/macros/s/AKfycbxWU2H5ruXtGQlwnqVBbI6fLZOLNTFOIfY387eHUBLUG5ZR13edQ5vrMDrM5tI3Gq8N/exec)
 
 <div align="center">
 
