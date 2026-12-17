@@ -89,7 +89,7 @@ Aplicación web usada en **Programando un Mundo Mejor**, el evento anual de la O
 
 <br/><br/>
 
-*«El mejor momento para empezar a aprender fue ayer. El segundo mejor es hoy.»*
+*«El mejor momento para empezar fue ayer. El segundo mejor es hoy.»*
 
 </div>
 
